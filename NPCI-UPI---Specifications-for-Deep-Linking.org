@@ -23,8 +23,8 @@ Sample  URI : upi://pay?parm-name=param-value&param-name=pram-value&...
 #+END_QUOTE
 
 3. *Null values* :This needs to be handled by PSP as Null value and should not passed into online message directly as a string value “null”.
-4. *Space* : Space shall be handled as per below method:
-* a) While generating/creating/Reading a QR, intent, NFC, BLE, UHF etc. space (“ ”) should be represented as “%20” and not “%”as to be compliant with existing Internet Standard RFC 3986 section 2.1 Percent-Encoding.
+4. *Space* : Space shall be handled as per below
+While generating/creating/Reading a QR, intent, NFC, BLE, UHF etc. space (“ ”) should be represented as “%20” and not “%”as to be compliant with existing Internet Standard RFC 3986 section 2.1 Percent-Encoding.
 
 #+BEGIN_QUOTE
 Note: Considering that the current PSP apps are developed to read “%” as space (“ ”), the Bank PSP should support both “%” and “%20”, till such time the ecosystem is aligned to the revision. Hence, backward compatibility should be ensured.
